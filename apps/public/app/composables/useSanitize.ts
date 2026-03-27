@@ -1,0 +1,68 @@
+import DOMPurify from 'isomorphic-dompurify'
+
+export function useSanitize() {
+  const sanitizeHtml = (html: string): string => {
+    return DOMPurify.sanitize(html, {
+      ALLOWED_TAGS: [
+        'h1',
+        'h2',
+        'h3',
+        'h4',
+        'h5',
+        'h6',
+        'p',
+        'br',
+        'hr',
+        'ul',
+        'ol',
+        'li',
+        'a',
+        'strong',
+        'em',
+        'b',
+        'i',
+        'u',
+        'blockquote',
+        'pre',
+        'code',
+        'img',
+        'table',
+        'thead',
+        'tbody',
+        'tr',
+        'th',
+        'td',
+        'div',
+        'span',
+        'figure',
+        'figcaption',
+        'video',
+        'source',
+        'iframe',
+      ],
+      ALLOWED_ATTR: [
+        'href',
+        'target',
+        'rel',
+        'src',
+        'alt',
+        'title',
+        'class',
+        'style',
+        'width',
+        'height',
+        'id',
+        'colspan',
+        'rowspan',
+        'controls',
+        'type',
+        'frameborder',
+        'allowfullscreen',
+      ],
+      ALLOW_DATA_ATTR: false,
+      ADD_ATTR: ['target'],
+    })
+  }
+
+  return { sanitizeHtml }
+}

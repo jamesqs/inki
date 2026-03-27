@@ -1,0 +1,10 @@
+{
+  "hello": "Hello bello mafa",
+  "nav": {
+    "subcategories": "Subcategories",
+    "properties": "Properties",
+    "all_properties": "All Properties",
+    "featured_properties": "Featured Properties",
+    "pending_review": "Pending Review"
+  }
+}

@@ -1,0 +1,8 @@
+.nuxt
+.output
+dist
+node_modules
+cache
+package-lock.json
+public/
+*.md

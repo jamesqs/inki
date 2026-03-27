@@ -1,0 +1,41 @@
+{
+  "name": "@inki/partner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "NODE_TLS_REJECT_UNAUTHORIZED=0 nuxt dev --port 3003",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "start": "node .output/server/index.mjs",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "dependencies": {
+    "@inki/composables": "workspace:*",
+    "@inki/types": "workspace:*",
+    "@inki/ui": "workspace:*",
+    "@inki/utils": "workspace:*",
+    "@nuxtjs/color-mode": "^4.0.0",
+    "@pinia/nuxt": "^0.11.2",
+    "@vueuse/core": "^14.1.0",
+    "@vueuse/nuxt": "^14.1.0",
+    "date-fns": "^4.1.0",
+    "leaflet": "^1.9.4",
+    "nuxt": "^4.0.0",
+    "pinia": "^3.0.3",
+    "typescript": "^5.8.3",
+    "vue": "^3.5.17",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.59",
+    "@nuxt/eslint": "^1.14.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/leaflet": "^1.9.21",
+    "eslint": "^9.39.2",
+    "prettier": "^3.8.1",
+    "tailwindcss": "^4.1.14"
+  }
+}

@@ -1,0 +1,172 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e3]:
+    - paragraph [ref=e4]: "500"
+    - heading "Server Error" [level=1] [ref=e5]
+    - paragraph [ref=e6]: window is not defined
+    - button "Back to home" [ref=e8]:
+      - generic [ref=e9]: Back to home
+  - status [ref=e10]
+  - iframe [ref=e11]:
+    - generic [ref=f2e2]:
+      - banner [ref=f2e3]:
+        - generic [ref=f2e5]:
+          - checkbox [ref=f2e6]
+          - generic "Light mode" [ref=f2e8] [cursor=pointer]:
+            - img [ref=f2e9]
+      - generic [ref=f2e13]:
+        - heading "Error" [level=4] [ref=f2e14]
+        - heading "An error has occurred" [level=1] [ref=f2e15]
+      - heading "window is not defined Copy error message to clipboard" [level=2] [ref=f2e19]:
+        - img [ref=f2e21]
+        - generic [ref=f2e23]: window is not defined
+        - button "Copy error message to clipboard" [ref=f2e24] [cursor=pointer]:
+          - img [ref=f2e25]
+      - generic [ref=f2e30]:
+        - heading "Stack Trace" [level=3] [ref=f2e33]
+        - generic [ref=f2e35]:
+          - generic [ref=f2e36]:
+            - generic [ref=f2e38]:
+              - checkbox "View All Frames" [ref=f2e39]
+              - generic [ref=f2e40]: View All Frames
+            - generic [ref=f2e42]:
+              - button "Pretty" [ref=f2e43]
+              - button "Raw" [ref=f2e44]
+          - list [ref=f2e47]:
+            - listitem [ref=f2e48]:
+              - generic [ref=f2e49]:
+                - button "node_modules/leaflet/dist/leaflet-src.js at line 230:19" [ref=f2e50]:
+                  - link "node_modules/leaflet/dist/leaflet-src.js" [ref=f2e51] [cursor=pointer]:
+                    - /url: vscode://file//Users/james/Documents/Development/inki/v4/admin/node_modules/leaflet/dist/leaflet-src.js:230
+                  - generic [ref=f2e52]:
+                    - text: at line
+                    - code [ref=f2e53]: 230:19
+                - button [ref=f2e55]:
+                  - img [ref=f2e56]
+              - code [ref=f2e60]:
+                - generic [ref=f2e74]: "lastTime = time + timeToCall; return window.setTimeout(fn, timeToCall); } var requestFn = window.requestAnimationFrame || getPrefixed('RequestAnimationFrame') || timeoutDefer; var cancelFn = window.cancelAnimationFrame || getPrefixed('CancelAnimationFrame') || getPrefixed('CancelRequestAnimationFrame') || function (id) { window.clearTimeout(id); }; // @function requestAnimFrame(fn: Function, context?: Object, immediate?: Boolean): Number // Schedules `fn` to be executed when the browser repaints. `fn` is bound to"
+            - listitem [ref=f2e75]:
+              - generic [ref=f2e76]:
+                - button "node_modules/leaflet/dist/leaflet-src.js at line 7:66" [ref=f2e77]:
+                  - link "node_modules/leaflet/dist/leaflet-src.js" [ref=f2e78] [cursor=pointer]:
+                    - /url: vscode://file//Users/james/Documents/Development/inki/v4/admin/node_modules/leaflet/dist/leaflet-src.js:7
+                  - generic [ref=f2e79]:
+                    - text: at line
+                    - code [ref=f2e80]: 7:66
+                - button [ref=f2e82]:
+                  - img [ref=f2e83]
+            - listitem [ref=f2e85]:
+              - generic [ref=f2e86]:
+                - button "node_modules/leaflet/dist/leaflet-src.js in Object.<anonymous> at line 10:3" [ref=f2e87]:
+                  - link "node_modules/leaflet/dist/leaflet-src.js" [ref=f2e88] [cursor=pointer]:
+                    - /url: vscode://file//Users/james/Documents/Development/inki/v4/admin/node_modules/leaflet/dist/leaflet-src.js:10
+                  - generic [ref=f2e89]:
+                    - text: in
+                    - code [ref=f2e90]: Object.<anonymous>
+                  - generic [ref=f2e91]:
+                    - text: at line
+                    - code [ref=f2e92]: 10:3
+                - button [ref=f2e94]:
+                  - img [ref=f2e95]
+      - generic [ref=f2e98]:
+        - heading "Error Cause" [level=3] [ref=f2e101]
+        - code [ref=f2e106]:
+          - generic [ref=f2e107]:
+            - text: "ReferenceError {"
+            - button "▼" [ref=f2e108]:
+              - generic [ref=f2e109]: ▼
+            - text: "}"
+      - generic [ref=f2e111]:
+        - heading "Request" [level=3] [ref=f2e113]
+        - generic [ref=f2e114]:
+          - generic [ref=f2e115]:
+            - heading "url" [level=4] [ref=f2e116]
+            - text: http://localhost:3000/ingatlan/create
+          - generic [ref=f2e117]:
+            - heading "method" [level=4] [ref=f2e118]
+            - text: GET
+          - generic [ref=f2e119]:
+            - heading "headers" [level=4] [ref=f2e120]
+            - table [ref=f2e121]:
+              - rowgroup [ref=f2e122]:
+                - row "host localhost:3000" [ref=f2e123]:
+                  - cell "host" [ref=f2e124]
+                  - cell "localhost:3000" [ref=f2e125]
+                - row "connection close" [ref=f2e126]:
+                  - cell "connection" [ref=f2e127]
+                  - cell "close" [ref=f2e128]
+                - row "sec-ch-ua \"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"" [ref=f2e129]:
+                  - cell "sec-ch-ua" [ref=f2e130]
+                  - cell "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"" [ref=f2e131]
+                - row "sec-ch-ua-mobile ?0" [ref=f2e132]:
+                  - cell "sec-ch-ua-mobile" [ref=f2e133]
+                  - cell "?0" [ref=f2e134]
+                - row "sec-ch-ua-platform \"macOS\"" [ref=f2e135]:
+                  - cell "sec-ch-ua-platform" [ref=f2e136]
+                  - cell "\"macOS\"" [ref=f2e137]
+                - row "upgrade-insecure-requests 1" [ref=f2e138]:
+                  - cell "upgrade-insecure-requests" [ref=f2e139]
+                  - cell "1" [ref=f2e140]
+                - row "user-agent Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36" [ref=f2e141]:
+                  - cell "user-agent" [ref=f2e142]
+                  - cell "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36" [ref=f2e143]
+                - row "accept-language en-US" [ref=f2e144]:
+                  - cell "accept-language" [ref=f2e145]
+                  - cell "en-US" [ref=f2e146]
+                - row "accept text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7" [ref=f2e147]:
+                  - cell "accept" [ref=f2e148]
+                  - cell "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7" [ref=f2e149]
+                - row "sec-fetch-site none" [ref=f2e150]:
+                  - cell "sec-fetch-site" [ref=f2e151]
+                  - cell "none" [ref=f2e152]
+                - row "sec-fetch-mode navigate" [ref=f2e153]:
+                  - cell "sec-fetch-mode" [ref=f2e154]
+                  - cell "navigate" [ref=f2e155]
+                - row "sec-fetch-user ?1" [ref=f2e156]:
+                  - cell "sec-fetch-user" [ref=f2e157]
+                  - cell "?1" [ref=f2e158]
+                - row "sec-fetch-dest document" [ref=f2e159]:
+                  - cell "sec-fetch-dest" [ref=f2e160]
+                  - cell "document" [ref=f2e161]
+                - row "accept-encoding gzip, deflate, br, zstd" [ref=f2e162]:
+                  - cell "accept-encoding" [ref=f2e163]
+                  - cell "gzip, deflate, br, zstd" [ref=f2e164]
+                - row "x-forwarded-for 127.0.0.1" [ref=f2e165]:
+                  - cell "x-forwarded-for" [ref=f2e166]
+                  - cell "127.0.0.1" [ref=f2e167]
+                - row "x-forwarded-port 3000" [ref=f2e168]:
+                  - cell "x-forwarded-port" [ref=f2e169]
+                  - cell "3000" [ref=f2e170]
+                - row "x-forwarded-proto http" [ref=f2e171]:
+                  - cell "x-forwarded-proto" [ref=f2e172]
+                  - cell "http" [ref=f2e173]
+  - iframe [ref=e12]:
+    - main [ref=f3e3]:
+      - paragraph [ref=f3e4]: "500"
+      - heading "Server Error" [level=1] [ref=f3e5]
+      - paragraph [ref=f3e6]: window is not defined
+      - button "Back to home" [ref=f3e8]:
+        - generic [ref=f3e9]: Back to home
+  - button "Toggle detailed error view" [expanded] [ref=e13] [cursor=pointer]:
+    - generic [ref=e14]: Toggle detailed error view
+  - generic:
+    - img
+  - generic:
+    - generic:
+      - generic:
+        - button "Go to parent" [disabled]
+        - button "Open in editor"
+        - button "Close"
+  - generic [ref=e15]:
+    - button "Toggle Nuxt DevTools" [ref=e16] [cursor=pointer]:
+      - img [ref=e17]
+    - generic "App load time" [ref=e20]:
+      - generic [ref=e21]: "827"
+      - generic [ref=e22]: ms
+    - button "Toggle Component Inspector" [ref=e24] [cursor=pointer]:
+      - img [ref=e25]
+  - region "Notifications (F8)":
+    - list
+```

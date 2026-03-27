@@ -1,0 +1,109 @@
+{
+  "expo": {
+    "name": "Inki",
+    "slug": "inki",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "inki",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#7199BA"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "hu.inki.app",
+      "associatedDomains": [
+        "applinks:inki.hu",
+        "applinks:www.inki.hu"
+      ]
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7199BA",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "hu.inki.app",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "inki.hu",
+              "pathPrefix": "/ingatlan"
+            },
+            {
+              "scheme": "https",
+              "host": "inki.hu",
+              "pathPrefix": "/login"
+            },
+            {
+              "scheme": "https",
+              "host": "inki.hu",
+              "pathPrefix": "/dashboard"
+            },
+            {
+              "scheme": "https",
+              "host": "inki.hu",
+              "pathPrefix": "/blog"
+            },
+            {
+              "scheme": "https",
+              "host": "www.inki.hu",
+              "pathPrefix": "/ingatlan"
+            },
+            {
+              "scheme": "https",
+              "host": "www.inki.hu",
+              "pathPrefix": "/login"
+            },
+            {
+              "scheme": "https",
+              "host": "www.inki.hu",
+              "pathPrefix": "/dashboard"
+            },
+            {
+              "scheme": "https",
+              "host": "www.inki.hu",
+              "pathPrefix": "/blog"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://inki.hu"
+        }
+      ],
+      "expo-font",
+      "expo-localization",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#7199BA",
+          "defaultChannel": "default",
+          "sounds": []
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

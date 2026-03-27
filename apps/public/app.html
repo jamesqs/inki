@@ -1,0 +1,131 @@
+<!doctype html>
+<html {{ HTML_ATTRS }}>
+  <head {{ HEAD_ATTRS }}>
+    <!-- Theme color for mobile browsers (Safari, Chrome) -->
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <!-- Google Tag Manager - Deferred loading for better LCP -->
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function loadGTM() {
+        if (window.gtmLoaded) return
+        window.gtmLoaded = true
+        ;(function (w, d, s, l, i) {
+          w[l] = w[l] || []
+          w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' })
+          var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s),
+            dl = l != 'dataLayer' ? '&l=' + l : ''
+          j.async = true
+          j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl
+          f.parentNode.insertBefore(j, f)
+        })(window, document, 'script', 'dataLayer', 'GTM-TC7N8GPL')
+      }
+      // Load GTM after page is interactive (3 second delay or user interaction)
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(function () {
+          setTimeout(loadGTM, 2000)
+        })
+      } else {
+        window.addEventListener('load', function () {
+          setTimeout(loadGTM, 2000)
+        })
+      }
+      // Also load on first user interaction
+      ;['mousedown', 'touchstart', 'scroll', 'keydown'].forEach(function (e) {
+        window.addEventListener(e, loadGTM, { once: true, passive: true })
+      })
+    </script>
+    <!-- End Google Tag Manager -->
+    <!-- Redirect from Facebook/Messenger in-app browser to external browser -->
+    <script>
+      ;(function () {
+        const ua = navigator.userAgent || navigator.vendor || window.opera
+        const isFacebookBrowser =
+          ua.indexOf('FBAN') > -1 ||
+          ua.indexOf('FBAV') > -1 ||
+          ua.indexOf('Instagram') > -1 ||
+          ua.indexOf('FB_IAB') > -1 ||
+          ua.indexOf('MessengerLite') > -1 ||
+          ua.indexOf('MessengerForiOS') > -1
+
+        if (isFacebookBrowser) {
+          // Create and show overlay immediately
+          const overlay = document.createElement('div')
+          overlay.id = 'fb-redirect-overlay'
+          overlay.style.cssText =
+            'position:fixed;top:0;left:0;width:100%;height:100%;background:white;z-index:2147483647;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;padding:20px;text-align:center;'
+          overlay.innerHTML =
+            '<div style="max-width:400px;"><svg style="width:80px;height:80px;margin-bottom:20px;" viewBox="0 0 24 24" fill="#1877f2"><path d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4M11,16.5L6.5,12L7.91,10.59L11,13.67L16.59,8.09L18,9.5L11,16.5Z"/></svg><h2 style="color:#1877f2;margin-bottom:20px;font-size:24px;font-weight:600;">Nyisd meg böngészőben</h2><p style="font-size:16px;color:#333;margin-bottom:30px;line-height:1.5;">Ez az oldal funkciói nem támogatottak ebben a böngészőben. Kérlek, nyisd meg külső böngészőben!</p><div style="background:#f0f2f5;border-radius:12px;padding:20px;margin-bottom:20px;text-align:left;"><p style="font-size:14px;color:#666;margin:0 0 15px 0;"><strong>📱 iOS (iPhone/iPad):</strong><br>1. Koppints a jobb felső sarokban a <strong style="font-size:20px;">⋯</strong> (három pont) ikonra<br>2. Válaszd: <strong>"Megnyitás Safari-ban"</strong></p><p style="font-size:14px;color:#666;margin:0;"><strong>🤖 Android:</strong><br>1. Koppints a jobb felső sarokban a <strong style="font-size:20px;">⋮</strong> (három pont) ikonra<br>2. Válaszd: <strong>"Megnyitás böngészőben"</strong> vagy <strong>"Megnyitás Chrome-ban"</strong></p></div><button onclick="location.reload()" style="margin-top:10px;padding:14px 32px;background:#1877f2;color:white;border:none;border-radius:8px;font-size:16px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(24,119,242,0.3);">Újrapróbálás</button></div>'
+
+          // Insert overlay as first child of body or create body if doesn't exist
+          if (document.body) {
+            document.body.insertBefore(overlay, document.body.firstChild)
+            document.body.style.overflow = 'hidden'
+          } else {
+            document.addEventListener('DOMContentLoaded', function () {
+              document.body.insertBefore(overlay, document.body.firstChild)
+              document.body.style.overflow = 'hidden'
+            })
+          }
+
+          // Block all clicks and interactions
+          overlay.addEventListener(
+            'click',
+            function (e) {
+              if (e.target.tagName !== 'BUTTON') {
+                e.stopPropagation()
+                e.preventDefault()
+              }
+            },
+            true
+          )
+
+          // Also try to open in external browser automatically
+          const currentUrl = window.location.href
+
+          if (/(iPhone|iPad|iPod)/.test(ua)) {
+            // iOS - multiple attempts with different schemes
+            setTimeout(function () {
+              window.location.href = 'x-safari-' + currentUrl
+            }, 500)
+            setTimeout(function () {
+              window.location.href = currentUrl + '?openExternally=1'
+            }, 1500)
+          } else if (/Android/.test(ua)) {
+            // Android - use intent with better fallback
+            setTimeout(function () {
+              const intentUrl =
+                'intent://' +
+                currentUrl.replace(/https?:\/\//, '') +
+                '#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;S.browser_fallback_url=' +
+                encodeURIComponent(currentUrl) +
+                ';end'
+              window.location.href = intentUrl
+            }, 500)
+            // Second attempt with Chrome
+            setTimeout(function () {
+              window.location.href = 'googlechrome://navigate?url=' + encodeURIComponent(currentUrl)
+            }, 1500)
+          }
+        }
+      })()
+    </script>
+    <!-- End Facebook/Messenger redirect -->
+    {{ HEAD }}
+  </head>
+  <body {{ BODY_ATTRS }}>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-TC7N8GPL"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    {{ APP }}
+  </body>
+</html>

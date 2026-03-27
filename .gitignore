@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+.nuxt/
+.output/
+dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+.fleet/
+.nova/
+.zed/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Mobile
+apps/mobile/ios/Pods/
+apps/mobile/android/.gradle/
+apps/mobile/android/build/
+
+# Laravel
+apps/api/storage/*.key
+apps/api/public/storage
+apps/api/public/hot
+apps/api/public/build
+apps/api/.phpunit.cache
+
+# Lock files (keep pnpm-lock, ignore others)
+package-lock.json
+yarn.lock
+*.sql
+
+# Docs with secrets
+apps/api/DIGITALOCEAN_EMAIL_SETUP.md
+apps/api/EMAIL_IMPLEMENTATION_SUMMARY.md
+apps/public/docs/setup/GOOGLE_OAUTH_SETUP.md

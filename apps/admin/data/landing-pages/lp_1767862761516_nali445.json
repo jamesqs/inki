@@ -1,0 +1,86 @@
+{
+  "id": "lp_1767862761516_nali445",
+  "campaignName": "Nyári kampány 2026",
+  "slug": "nyri-kampny-2026",
+  "status": "draft",
+  "theme": {
+    "primaryColor": "#3b82f6",
+    "secondaryColor": "#1e40af",
+    "backgroundColor": "#ffffff",
+    "textColor": "#1f2937",
+    "accentColor": "#f59e0b",
+    "fontFamily": "Inter, system-ui, sans-serif"
+  },
+  "hero": {
+    "title": "Üdvözöljük!",
+    "subtitle": "Fedezze fel szolgáltatásainkat",
+    "backgroundType": "gradient",
+    "gradientFrom": "#3b82f6",
+    "gradientTo": "#1e40af",
+    "alignment": "center"
+  },
+  "ctas": [
+    {
+      "text": "Kezdjük el",
+      "url": "#",
+      "style": "primary",
+      "size": "lg",
+      "position": "hero"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section_1767864407689",
+      "type": "text",
+      "title": "",
+      "content": "<p>akármi vakármi nyakármi</p>",
+      "images": [],
+      "backgroundColor": "#ffffff",
+      "textColor": "#1f2937",
+      "order": 0,
+      "visible": true
+    },
+    {
+      "id": "section_1767864429831",
+      "type": "text",
+      "title": "lábláp",
+      "content": "<p>papesz</p>",
+      "images": [],
+      "backgroundColor": "#ffffff",
+      "textColor": "#1f2937",
+      "order": 1,
+      "visible": true
+    }
+  ],
+  "form": {
+    "enabled": false,
+    "title": "Kapcsolatfelvétel",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "label": "Név",
+        "required": true
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "label": "E-mail",
+        "required": true
+      },
+      {
+        "name": "message",
+        "type": "textarea",
+        "label": "Üzenet",
+        "required": false
+      }
+    ],
+    "submitButtonText": "Küldés"
+  },
+  "meta": {
+    "title": "Nyári kampány 2026",
+    "description": ""
+  },
+  "createdAt": "2026-01-08T08:59:21.516Z",
+  "updatedAt": "2026-01-08T09:27:19.421Z"
+}

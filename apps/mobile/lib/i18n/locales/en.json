@@ -1,0 +1,116 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "search": "Search",
+    "noResults": "No results",
+    "seeAll": "See all"
+  },
+  "tabs": {
+    "home": "Home",
+    "search": "Search",
+    "publish": "Publish",
+    "favorites": "Favorites",
+    "profile": "Profile"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Register",
+    "logout": "Log out",
+    "email": "Email address",
+    "password": "Password",
+    "passwordConfirm": "Confirm password",
+    "name": "Full name",
+    "phone": "Phone number",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginWith": "Log in with:",
+    "registerWith": "Register with:"
+  },
+  "home": {
+    "heroTitle": "Find your dream home",
+    "heroSubtitle": "Search properties across Hungary",
+    "featured": "Featured properties",
+    "latestBlog": "Latest articles"
+  },
+  "search": {
+    "title": "Property search",
+    "filters": "Filters",
+    "applyFilters": "Apply filters",
+    "clearFilters": "Clear filters",
+    "listingType": "Type",
+    "sale": "For sale",
+    "rent": "For rent",
+    "category": "Category",
+    "location": "Location",
+    "priceRange": "Price range",
+    "priceMin": "Price from",
+    "priceMax": "Price to",
+    "areaRange": "Area",
+    "areaMin": "m² from",
+    "areaMax": "m² to",
+    "rooms": "Rooms",
+    "newBuilding": "New building",
+    "sort": "Sort",
+    "results": "{{count}} results",
+    "mapView": "Map",
+    "listView": "List"
+  },
+  "property": {
+    "details": "Details",
+    "description": "Description",
+    "attributes": "Features",
+    "location": "Location",
+    "seller": "Seller",
+    "contact": "Contact",
+    "favorite": "Add to favorites",
+    "unfavorite": "Remove from favorites",
+    "share": "Share",
+    "photos": "{{count}} photos",
+    "pricePerSqm": "Ft/m²",
+    "sqm": "m²",
+    "rooms_one": "{{count}} room",
+    "rooms_other": "{{count}} rooms"
+  },
+  "publish": {
+    "title": "Publish property",
+    "step1": "Basic info",
+    "step2": "Location",
+    "step3": "Details",
+    "step4": "Description",
+    "step5": "Photos",
+    "step6": "Review",
+    "submit": "Submit listing",
+    "success": "Successfully published!"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "No favorite properties yet",
+    "emptyAction": "Browse properties and save your favorites!"
+  },
+  "profile": {
+    "title": "Profile",
+    "myProperties": "My properties",
+    "messages": "Messages",
+    "savedSearches": "Saved searches",
+    "settings": "Settings",
+    "editProfile": "Edit profile",
+    "language": "Language",
+    "notifications": "Notifications"
+  },
+  "messages": {
+    "title": "Messages",
+    "empty": "No messages",
+    "send": "Send",
+    "placeholder": "Type your message..."
+  }
+}

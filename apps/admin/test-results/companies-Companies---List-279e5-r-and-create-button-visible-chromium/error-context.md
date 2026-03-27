@@ -1,0 +1,76 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img "Real Estate" [ref=e8]
+      - generic [ref=e10]:
+        - generic [ref=e12]:
+          - img "Inki" [ref=e14]
+          - generic [ref=e15]:
+            - heading "Inki Admin" [level=1] [ref=e16]
+            - paragraph [ref=e17]: Ingatlankezelő rendszer
+        - generic [ref=e19]:
+          - heading "Professzionális ingatlan kezelés" [level=2] [ref=e20]:
+            - text: Professzionális
+            - text: ingatlan kezelés
+          - paragraph [ref=e21]: Modern eszközök az ingatlanok hatékony menedzseléséhez és értékesítéséhez.
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - img [ref=e25]
+              - generic [ref=e27]: Ingatlanok
+            - generic [ref=e28]:
+              - img [ref=e29]
+              - generic [ref=e31]: Statisztikák
+            - generic [ref=e32]:
+              - img [ref=e33]
+              - generic [ref=e35]: Hírlevelek
+          - paragraph [ref=e36]:
+            - text: Photo by
+            - link "Unsplash" [ref=e37] [cursor=pointer]:
+              - /url: https://unsplash.com
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - heading "Bejelentkezés" [level=2] [ref=e42]
+          - paragraph [ref=e43]: Add meg az email címed és jelszavad
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e46]: Email cím
+            - generic [ref=e47]:
+              - generic:
+                - img
+              - textbox "admin@example.com" [ref=e48]
+          - generic [ref=e49]:
+            - generic [ref=e50]: Jelszó
+            - generic [ref=e51]:
+              - generic:
+                - img
+              - textbox "Jelszó megadása" [ref=e52]
+              - button [ref=e53]:
+                - img [ref=e54]
+          - generic [ref=e58] [cursor=pointer]:
+            - checkbox "Emlékezz rám" [ref=e59]
+            - generic [ref=e60]: Emlékezz rám
+          - button "Bejelentkezés" [ref=e61]:
+            - generic [ref=e62]: Bejelentkezés
+      - paragraph [ref=e64]: Inki Admin Dashboard v2.0
+  - generic:
+    - img
+  - generic:
+    - generic:
+      - generic:
+        - button "Go to parent" [disabled]
+        - button "Open in editor"
+        - button "Close"
+  - generic [ref=e65]:
+    - button "Toggle Nuxt DevTools" [ref=e66] [cursor=pointer]:
+      - img [ref=e67]
+    - generic "Page load time" [ref=e70]:
+      - generic [ref=e71]: "63"
+      - generic [ref=e72]: ms
+    - button "Toggle Component Inspector" [ref=e74] [cursor=pointer]:
+      - img [ref=e75]
+```

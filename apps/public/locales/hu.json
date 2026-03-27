@@ -1,0 +1,83 @@
+{
+  "categories": "kategóriák",
+  "advancedSearch": "részletes keresés",
+  "buy": "Eladó ingagtlanok",
+  "rent": "Kiadó ingatlanok",
+  "sell": "Eladnám ingatlanom",
+  "news": "hírek",
+  "blog": "blog",
+  "properties": {
+    "floor_plan": {
+      "title": "Alaprajz",
+      "upload_image": "Kép feltöltése",
+      "draw_plan": "Alaprajz rajzolása",
+      "upload_floor_plan": "Alaprajz feltöltése",
+      "drop_floor_plan_here": "Húzd ide az alaprajzot",
+      "drag_and_drop": "Húzd ide a képet vagy kattints a kiválasztáshoz",
+      "supported_formats": "Támogatott formátumok: JPG, PNG, WebP. Max 10MB méret.",
+      "tools": {
+        "select": "Kiválasztás",
+        "wall": "Fal",
+        "door": "Ajtó",
+        "window": "Ablak",
+        "text": "Szöveg",
+        "objects": "Objektumok",
+        "bed": "Ágy",
+        "table": "Asztal",
+        "chair": "Szék",
+        "sofa": "Kanapé",
+        "bathtub": "Fürdőkád",
+        "toilet": "Toalett",
+        "sink": "Mosdó",
+        "stove": "Tűzhely"
+      },
+      "actions": {
+        "finish_wall": "Fal befejezése",
+        "cancel_wall": "Fal törlése",
+        "delete_selected": "Kiválasztott törlése",
+        "clear_all": "Összes törlése",
+        "undo": "Visszavonás"
+      },
+      "instructions": {
+        "select_mode": "Kattints az objektumokra a kiválasztáshoz. Húzd őket a mozgatáshoz, használd a fogantyúkat az átméretezéshez. Dupla kattintás a szövegen a szerkesztéshez. Nyomd meg a Kiválasztott törlése gombot az eltávolításhoz.",
+        "wall_start": "Kattints a vászonra a falpontok elhelyezésének megkezdéséhez. Tartsd nyomva a Shift-et a vízszintes/függőleges vonalakhoz.",
+        "wall_second_point": "Kattints további pontok hozzáadásához. Tartsd nyomva a Shift-et az egyenes vonalakhoz. Mozgasd a kurzort a kezdőpont közelébe a szoba bezárásához (zöld kör = illesztési pont).",
+        "wall_continue": "{count} pont elhelyezve. Tartsd nyomva a Shift-et az egyenes vonalakhoz. Mozgasd a kurzort bármelyik végpont közelébe az illesztéshez (zöld kör). Kattints a \"Fal befejezése\" gombra a befejezéshez.",
+        "door_mode": "Kattints és húzd az ajtók elhelyezéséhez. Az ajtók automatikusan illeszkednek a közeli falakhoz.",
+        "window_mode": "Kattints és húzd az ablakok elhelyezéséhez. Az ablakok automatikusan illeszkednek a közeli falakhoz.",
+        "text_mode": "Kattints bárhová a vászonra szöveg hozzáadásához. Megjelenik egy párbeszédablak a szöveg megadásához.",
+        "object_mode": "Kattints bárhová a vászonra egy {object} elhelyezéséhez. Használd a Kiválasztás eszközt a mozgatáshoz vagy átméretezéshez."
+      },
+      "text_dialog": {
+        "title": "Szöveg megadása",
+        "placeholder": "Írd be a szöveget itt...",
+        "cancel": "Mégse",
+        "add_text": "Szöveg hozzáadása"
+      }
+    }
+  },
+  "cookie_banner": {
+    "title": "Süti beállítások",
+    "subtitle": "Az adataid védelme fontos számunkra",
+    "description": "Az Inki.hu sütiket és hasonló technológiákat használ a weboldal működéséhez, a felhasználói élmény javításához és statisztikai célokra. Az alábbi beállításokkal személyre szabhatod, hogy mely sütiket szeretnéd engedélyezni.",
+    "always_active": "Mindig aktív",
+    "necessary": {
+      "title": "Feltétlenül szükséges sütik",
+      "description": "Ezek a sütik elengedhetetlenek a weboldal alapvető funkcióinak működéséhez, mint például a bejelentkezés és a navigáció. Ezek a sütik nem tárolnak személyes azonosításra alkalmas információkat.",
+      "includes": "Tartalmazza: Google/Facebook bejelentkezés, munkamenet-kezelés, biztonsági funkciók"
+    },
+    "analytics": {
+      "title": "Analitikai sütik",
+      "description": "Ezek a sütik segítenek megérteni, hogyan használják a látogatók a weboldalt. Az információkat névtelen formában gyűjtjük és összesítve elemezzük."
+    },
+    "marketing": {
+      "title": "Marketing sütik",
+      "description": "Ezeket a sütiket arra használjuk, hogy releváns hirdetéseket jelenítsünk meg számodra és mérjük marketing kampányaink hatékonyságát."
+    },
+    "accept_all": "Összes elfogadása",
+    "save_preferences": "Beállítások mentése",
+    "reject_all": "Összes elutasítása",
+    "privacy_policy": "Adatvédelmi irányelvek",
+    "cookie_policy": "Sütiszabályzat"
+  }
+}

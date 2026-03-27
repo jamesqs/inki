@@ -1,0 +1,116 @@
+{
+  "common": {
+    "loading": "Betoltese...",
+    "error": "Hiba tortent",
+    "retry": "Ujra",
+    "cancel": "Megse",
+    "save": "Mentes",
+    "delete": "Torles",
+    "edit": "Szerkesztes",
+    "back": "Vissza",
+    "next": "Kovetkezo",
+    "done": "Kesz",
+    "search": "Kereses",
+    "noResults": "Nincs talalat",
+    "seeAll": "Osszes megtekintese"
+  },
+  "tabs": {
+    "home": "Fooldal",
+    "search": "Kereses",
+    "publish": "Hirdetes",
+    "favorites": "Kedvencek",
+    "profile": "Profil"
+  },
+  "auth": {
+    "login": "Bejelentkezes",
+    "register": "Regisztracio",
+    "logout": "Kijelentkezes",
+    "email": "E-mail cim",
+    "password": "Jelszo",
+    "passwordConfirm": "Jelszo megerositese",
+    "name": "Teljes nev",
+    "phone": "Telefonszam",
+    "forgotPassword": "Elfelejtett jelszo?",
+    "noAccount": "Meg nincs fiokod?",
+    "hasAccount": "Mar van fiokod?",
+    "loginWith": "Bejelentkezes ezzel:",
+    "registerWith": "Regisztracio ezzel:"
+  },
+  "home": {
+    "heroTitle": "Talald meg alomotthonodat",
+    "heroSubtitle": "Keress ingatlanok kozott egesz Magyarorszagon",
+    "featured": "Kiemelt ingatlanok",
+    "latestBlog": "Legfrissebb cikkek"
+  },
+  "search": {
+    "title": "Ingatlan kereses",
+    "filters": "Szurok",
+    "applyFilters": "Szurok alkalmazasa",
+    "clearFilters": "Szurok torlese",
+    "listingType": "Tipus",
+    "sale": "Elado",
+    "rent": "Kiado",
+    "category": "Kategoria",
+    "location": "Helyszin",
+    "priceRange": "Araertartomaeny",
+    "priceMin": "Ar tol",
+    "priceMax": "Ar ig",
+    "areaRange": "Terulet",
+    "areaMin": "m2 tol",
+    "areaMax": "m2 ig",
+    "rooms": "Szobak",
+    "newBuilding": "Ujepitesu",
+    "sort": "Rendezes",
+    "results": "{{count}} talalat",
+    "mapView": "Terkep",
+    "listView": "Lista"
+  },
+  "property": {
+    "details": "Reszletek",
+    "description": "Leiras",
+    "attributes": "Jellemzok",
+    "location": "Elhelyezkedes",
+    "seller": "Elado",
+    "contact": "Kapcsolatfelvetel",
+    "favorite": "Kedvencekhez adas",
+    "unfavorite": "Eltavolitas a kedvencekbol",
+    "share": "Megosztas",
+    "photos": "{{count}} foto",
+    "pricePerSqm": "Ft/m2",
+    "sqm": "m2",
+    "rooms_one": "{{count}} szoba",
+    "rooms_other": "{{count}} szoba"
+  },
+  "publish": {
+    "title": "Ingatlan hirdetes",
+    "step1": "Alapadatok",
+    "step2": "Helyszin",
+    "step3": "Reszletek",
+    "step4": "Leiras",
+    "step5": "Fotok",
+    "step6": "Attekintes",
+    "submit": "Hirdetes bekulodese",
+    "success": "Sikeres hirdetes!"
+  },
+  "favorites": {
+    "title": "Kedvencek",
+    "empty": "Meg nincsenek kedvenc ingatlanaid",
+    "emptyAction": "Bongeszd az ingatlanokat es mentsd el kedvenceidet!"
+  },
+  "profile": {
+    "title": "Profil",
+    "myProperties": "Hirdeteseim",
+    "messages": "Uzenetek",
+    "savedSearches": "Mentett keresesek",
+    "settings": "Beallitasok",
+    "editProfile": "Profil szerkesztese",
+    "language": "Nyelv",
+    "notifications": "Ertesitesek"
+  },
+  "messages": {
+    "title": "Uzenetek",
+    "empty": "Nincsenek uzeneteid",
+    "send": "Kuldes",
+    "placeholder": "Ird ide az uzeneted..."
+  }
+}
