@@ -1,0 +1,29 @@
+name: inki-partner
+region: fra
+
+static_sites:
+  - name: partner
+    github:
+      repo: jamesqs/inki
+      branch: main
+      deploy_on_push: true
+    source_dir: /
+    build_command: |
+      npm install -g pnpm@10.11.0 &&
+      pnpm install --frozen-lockfile &&
+      pnpm --filter @inki/partner generate
+    output_dir: apps/partner/.output/public
+    environment_slug: node-js
+    envs:
+      - key: NUXT_PUBLIC_API_URL
+        value: "https://api.inki.hu/api"
+        type: GENERAL
+      - key: STORAGE_BASE_URL
+        value: "https://api.inki.hu"
+        type: GENERAL
+      - key: NUXT_PUBLIC_TURNSTILE_SITE_KEY
+        value: ""
+        type: GENERAL
+    routes:
+      - path: /
+    catchall_document: index.html
