@@ -1,5 +1,9 @@
-name: inki-partner
+name: inki-partner-dev
 region: fra
+
+domains:
+  - domain: partner.dev.inki.hu
+    type: PRIMARY
 
 static_sites:
   - name: partner
@@ -16,10 +20,10 @@ static_sites:
     environment_slug: node-js
     envs:
       - key: NUXT_PUBLIC_API_URL
-        value: "https://api.inki.hu/api"
+        value: "https://api.dev.inki.hu/api"
         type: GENERAL
       - key: STORAGE_BASE_URL
-        value: "https://api.inki.hu"
+        value: "https://api.dev.inki.hu"
         type: GENERAL
       - key: NUXT_PUBLIC_TURNSTILE_SITE_KEY
         value: ""
